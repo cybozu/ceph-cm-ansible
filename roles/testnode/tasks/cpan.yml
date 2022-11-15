@@ -46,8 +46,8 @@
   ignore_errors: true
   changed_when: false
 
-- name: "Install Amazon::S3."
-  cpanm:
-    name: "Amazon::S3"
-  when: cpan_check is defined and
-        cpan_check.rc != 0
+# - name: "Install Amazon::S3."
+#   cpanm:
+#     name: "Amazon::S3"
+#   when: cpan_check is defined and
+#         cpan_check.rc != 0
